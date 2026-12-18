@@ -6,9 +6,7 @@ y desarrollador web freelance. Hago landing pages y aplicaciones web para negoci
 ## Qué hago
 
 - Páginas web para negocios pequeños.
-- Aplicaciones web internas, como conciliación bancaria, cuadre de caja e impresión
-  de etiquetas. Su código es privado, pero puedo mostrarlas en una demostración.
-
+- Aplicaciones web internas
 ## Proyectos públicos
 
 - **Compilación vs. intérprete**: notas y ejercicios que comparan lenguajes
